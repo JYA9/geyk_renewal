@@ -1,0 +1,21 @@
+@font-face {
+	font-family: Pretendard;
+	src: url(public/assets/fonts/PretendardVariable.woff2) format("woff2");
+	font-weight: 45 920;
+	font-display: swap;
+}
+body { margin: 0; color: #183122; background: #fff; font: 1rem/1.7 Pretendard, sans-serif; }
+a { color: #226144; text-underline-offset: .2em; }
+.skip-link { position: absolute; top: -100px; }
+.skip-link:focus { top: 0; background: #fff; padding: .6rem; z-index: 1; }
+.content-header, .content-footer { padding: 1rem max(1.25rem, calc((100% - 68rem) / 2)); background: #edf3ed; }
+.content-header, .content-header ul { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.content-header ul { list-style: none; margin: 0; padding: 0; }
+.content-header img { display: block; object-fit: contain; }
+.content-main { width: min(48rem, calc(100% - 2.5rem)); margin: 3rem auto; min-height: 52vh; overflow-wrap: anywhere; }
+.content-main img, .content-main video, .content-main iframe, textarea { max-width: 100%; }
+.content-main img, .content-main video { height: auto; }
+.entry-content { display: flow-root; }
+.content-main h1, .content-main h2 { line-height: 1.25; }
+.content-main article + article, .comments { margin-top: 2rem; border-top: 1px solid #ccd9d0; }
+.post-date { color: #456350; }
